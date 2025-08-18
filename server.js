@@ -13,6 +13,7 @@ app.use(express.json());
 app.use('/api/upload', uploadRoutes);
 app.use('/api/analyze', analyzeRoutes);
 
+// Health check endpoint for Render
 app.get('/healthz', (req, res) => {
   res.status(200).json({ status: 'OK', message: 'AI Content Hub Backend is running' });
 });
